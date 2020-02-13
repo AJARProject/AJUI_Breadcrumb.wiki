@@ -17,7 +17,7 @@
   * [Getting Started](https://github.com/AJARProject/AJUI_Breadcrumb/wiki/9.-Getting-started)
 
 * Lab
-  * [User manual](https://github.com/AJARProject/AJUI_Breadcrumb/wiki/Lab---User-Manual)
+  * [User Manual](https://github.com/AJARProject/AJUI_Breadcrumb/wiki/Lab---User-Manual)
 
 
 **Manuel d'utilisation** :fr:
