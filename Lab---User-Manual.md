@@ -197,7 +197,7 @@ This feature allows you to delete all exceptions from a template. The template w
 This will make the properties of a model inaccessible and thus prevent them from being accidentally modified. 
  
 <p align="center">
-  <img src="https://github.com/AJARProject/AJUI_Breadcrumb/blob/master/wikiMedia/lab/BCLabProtect.png.png">
+  <img src="https://github.com/AJARProject/AJUI_Breadcrumb/blob/master/wikiMedia/lab/BCLabProtect.png">
 </p>
 
 A banner is displayed when a template is protected.
