@@ -4,6 +4,7 @@ This wiki includes documentation for the AJUI_Banner component in English and Fr
 
 It also includes documentation on the AJUI_BannerLab application in these two languages.
 
+<br>
 
 Ce wiki inclut la documentation du composant AJUI_Banner en langue anglaise et en français.
 
