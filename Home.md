@@ -1,11 +1,11 @@
-## Welcome to the AJUI_Breadcrumb wiki!
+## Welcome to the AJUI_BreadCrumb wiki!
 
-This wiki includes documentation for the AJUI_Banner component in English and French.
+This wiki includes documentation for the AJUI_BreadCrumb component in English and French.
 
-It also includes documentation on the AJUI_BannerLab application in these two languages.
+It also includes documentation on the AJUI_BreadCrumb application in these two languages.
 
 <br>
 
-Ce wiki inclut la documentation du composant AJUI_Banner en langue anglaise et en français.
+Ce wiki inclut la documentation du composant AJUI_BreadCrumb en langue anglaise et en français.
 
-Il contient aussi une documentation sur l’application AJUI_BannerLab dans ces deux langues.
+Il contient aussi une documentation sur l’application AJUI_BreadCrumb dans ces deux langues.
