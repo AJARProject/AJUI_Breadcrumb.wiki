@@ -1,12 +1,12 @@
 # Overview
 
-The "AJUI_BreadCrumb" component is delivered with the "AJUI_BreadCrumbLab" application. This productivity application, provided with its source code on Github, is intended to become your creative and test laboratory for the implementation of the "AJUI_BreadCrumb" component.
+The **AJUI_BreadCrumb** component is delivered with the **AJUI_BreadCrumbLab** application. This productivity application, provided with its source code on Github, is intended to become your creative and test laboratory for the implementation of the "AJUI_BreadCrumb" component.
 
-AJUI_BreadCrumbLab is aimed at facilitating the integration of the "AJUI_BreadCrumb" component into your application. The three main advantages are:
+**AJUI_BreadCrumbLab** is aimed at facilitating the integration of the **AJUI_BreadCrumb** component into your application. The three main advantages are:
 
 1. It shortens the development time required to define your Breadcrumb. 
 2. It allows a dynamic visual rendering of your Breadcrumb, for each state.
-3. It offers a simple and fast management of your different models that can be imported into your own applications that use the "AJUI BreadCrumb" component.
+3. It offers a simple and fast management of your different models that can be imported into your own applications that use the **AJUI_BreadCrumb** component.
 
 The Lab provides you with a graphical interface that exposes all states and properties with a dynamic display of the result.
 
@@ -18,7 +18,7 @@ Once you have obtained the expected graphical representation of your Breadcrumb 
 
 The Lab will allow you to create as many templates as you wish. It is supplied with a fairly large number of basic templates and covers a wide range of Breadcrumb types. You can duplicate these to make them available and thus serve as a basis for your own templates. 
 
-The application also provides you a HDI form (How Do I) presenting a usage context of the AJUI Button component.
+The application also provides you a HDI form (How Do I) presenting a usage context of the **AJUI_BreadCrumb** component.
 
 # The templates
 
