@@ -1,4 +1,3 @@
-# Liste des propriétés
 
 Un BreadCrumb possède un ensemble de propriétés qui vont permettre de définir sa représentation et ses interactions avec le formulaire hôte. Dans ce chapitre, nous allons passer en revue les différentes propriétés existantes accessibles par une formule faisant office de **Setter** ou de **Getter** . 
 
