@@ -160,6 +160,8 @@ This is to simplify the recovery of images and the template to use them in your 
   <img src="https://github.com/AJARProject/AJUI_Breadcrumb/blob/master/wikiMedia/lab/BCLabSave.png">
 </p>
 
+You can make a quick save using **option + click (mac)** or **alt + click (window)**, this will pass the confirmation and save the template in the same location.
+
 <br>
 
 ### Delete a Template
