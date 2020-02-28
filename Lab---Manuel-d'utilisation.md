@@ -164,6 +164,8 @@ Cette opération a pour but de faciliter la récupération des images et du mod�
   <img src="https://github.com/AJARProject/AJUI_Breadcrumb/blob/master/wikiMedia/lab/BCLabSave.png">
 </p>
 
+Vous pouvez réaliser un quick save en utilisant **option + clic (mac)** ou **alt + clic (window)**, cela aura pour effet de passer la confirmation et de sauvegarder le template au même emplacement.
+
 <br>
 
 ### Supprimer un modèle
