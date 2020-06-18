@@ -1,1 +1,1 @@
-AJUI BreadCrumb 1.2.1 - Thursday, 13 February 2020
+AJUI BreadCrumb 1.2.2 - Thursday, 18 June 2020
