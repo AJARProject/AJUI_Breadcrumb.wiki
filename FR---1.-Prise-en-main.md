@@ -60,8 +60,8 @@ La seule différence en terme de code se trouvent lors de la création de l'inst
 
 ````
   //avec les formules
-    $myBtn:=new AJUI_BreadCrumb ()
+    $myBC:=new AJUI_BreadCrumb ()
 
   //avec la classe
-    $myBtn:= AJUI_Breadcrumb.new ()
+    $myBC:= AJUI_Breadcrumb.new ()
 ````
