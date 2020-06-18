@@ -52,3 +52,16 @@ Nous avons fait le tour au niveau des bases de construction et pour la suite, no
 
 AJUI_BreadcrumbLab vous met à disposition un environnement vous permettant de mieux appréhender les résultats graphiques des différentes propriétés et de créer rapidement des templates afin de vous simplifier la définition de vos Breadcrumb. Cela permet aussi de voir de façon clair quelles propriétés sont utilisables par chaque modèle. Il est livré avec un certain nombre de modèles prédéfinis.
 
+# AJUI_BreadCrumb classe
+
+Depuis la V18R3, vous pouvez remplacer l'instance retournée par **New AJUI_BreadCrumb** par l'appel de la classe Breadcrumb. Les fonctions de la classe Breadcrumb utilisent les mêmes noms et les mêmes paramètres que pour les formules obtenable par **New AJUI_BreadCrumb**. Les valeurs par défaut sont également les mêmes.
+
+La seule différence en terme de code se trouvent lors de la création de l'instance : 
+
+````
+  //avec les formules
+    $myBtn:=new AJUI_BreadCrumb ()
+
+  //avec la classe
+    $myBtn:= AJUI_Breadcrumb.new ()
+````
