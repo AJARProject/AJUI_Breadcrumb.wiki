@@ -21,6 +21,29 @@ $bc:=New AJUI_BreadCrumb ($template_obj)
 
 <br>
 
+**AJUI_Breadcrumb** ( { template_param } ) -> breadcrump
+
+Cette méthode remplace New AJUI_BreadCrumb à partir de la V18R3, elle permet de retourner la classe Breadcrumb. Les fonctions de la classe sont identiques aux formules. 
+
+Il est possible de lui passer en paramètre un objet (template_param) afin d’importer un template existant (fichier JSON). Propriétés attendues de l'objet (template_param) passé en paramètre :
+* **templateName** : Correspond au nom du fichier JSON à importer (template). Si le fichier n’est pas trouvé, la méthode retournera une nouvelle instance d’AJUI_Breadcrumb.
+* **templatePath** (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_BreadCrumb_Templates/).
+ 
+```
+C_OBJECT($template_obj;$bc)
+
+$templateName:="MybreadcrumbTemplate.json"
+$templatePath:=Get 4D folder (Current resources folder)
+$templatePath:=$templatePath+"my_Templates_Folder"+folder separator
+
+$template_obj:=New object ()
+$template_obj.templateName:=$templateName
+$template_obj.templatePath:=$templatePath
+$bc:=AJUI_Breadcrumb.new() ($template_obj)
+```
+
+<br>
+
 **AJUI_BC_info** -> version
 
 Cette méthode retourne une chaîne de caractère représentant le numéro de version du composant.
