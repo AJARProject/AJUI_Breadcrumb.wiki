@@ -1,4 +1,4 @@
-**New AJUI_BreadCrumb** ( { template_param } ) -> breadcrump
+**New AJUI_BreadCrumb** ( { template_param } ) -> instance
 
 Cette méthode retourne une variable objet (breadcrump) qui représente une instance d’AJUI_BreadCrumb. Elle contient l’ensemble des propriétés et leurs valeurs par défaut ainsi que les formules (fonctions membres) pour les manipuler. 
 
@@ -21,7 +21,7 @@ $bc:=New AJUI_BreadCrumb ($template_obj)
 
 <br>
 
-**AJUI_Breadcrumb** ( { template_param } ) -> breadcrump
+**AJUI_Breadcrumb** ( { template_param } ) -> classe
 
 Cette méthode remplace New AJUI_BreadCrumb à partir de la V18R3, elle permet de retourner la classe Breadcrumb. Les fonctions de la classe sont identiques aux formules. 
 
