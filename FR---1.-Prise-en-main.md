@@ -8,10 +8,10 @@ Dans cette partie, nous décrivons la suite d’opération à réaliser afin de 
 
 ## Prerequisites
 
-AJUI_Breadcrumb a besoin d’un objet de type image qui va servir de modèle. Cet objet est fourni avec la librairie "BreadCrumb.4IL" que vous pouvez ouvrir depuis votre application (/File/Open/Object Library...) et il vous suffira de faire glisser (Drag & Drop) l’objet « BreadCrumb_object » sur votre formulaire. 
+AJUI_Breadcrumb a besoin d’un objet de type image qui va servir de modèle. Cet objet est fourni avec la librairie [AJUI_Library](https://github.com/AJARProject/AJUI_Library) que vous pouvez ouvrir depuis votre application (/File/Open/Object Library...) et il vous suffira de faire glisser (Drag & Drop) l’objet « BreadCrumb_object » sur votre formulaire. 
 
 <p align="center">
-  <img src="https://github.com/AJARProject/AJUI_Breadcrumb/blob/master/wikiMedia/libraryBC.png">
+  <img src="https://github.com/AJARProject/AJUI_Library/blob/master/wikiMedia/AJUI_Library2.png">
 </p>
  
 Vous pourrez dupliquer cet objet pour créer autant de Breadcrumb que nécessaire. Chaque Breadcrumb devra avoir un nom spécifique que vous pouvez définir à votre fantaisie. 
