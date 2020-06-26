@@ -22,7 +22,7 @@ Si vous créez le Breadcrumb par vous-même, n’oubliez pas d’activer les év
 ## Base de création d’un breadcrumb
 La première chose à faire lors de la création d’un Breadcrumb est d’ouvrir la méthode de votre objet de formulaire image et de créer une instance avec la méthode « New AJUI_BreadCrumb ». Ensuite, associer le nom de votre objet de formulaire à l’instance avec la fonction membre « Name ». Puis, ajouter des sections avec la fonction membre « AddSection ». Voilà, le Breadcrumb est créé et va utiliser les valeurs par défaut, il ne vous reste plus qu'à adapter les paramètres de celui-ci à vos besoins en termes d'interface et de fonctionnement.
 
-```
+```4d
 Case of
   : (Form event code =On Load)
 
@@ -58,7 +58,7 @@ Depuis la V18R3, vous pouvez remplacer l'instance retournée par **New AJUI_Brea
 
 La seule différence en terme de code se trouvent lors de la création de l'instance : 
 
-````
+````4d
   //avec les formules
     $myBC:=new AJUI_BreadCrumb ()
 
