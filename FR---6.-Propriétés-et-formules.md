@@ -7,7 +7,7 @@ Toutes les formules pourront être appelées au premier niveau de l’objet.
 
 Concernant les propriétés touchant aux couleurs, vous pouvez leur passer un code couleur sous forme d'une chaîne CSS ( Exemple: "blue" ou "#0000FF" ou "rgb(0,0,255)" )
 
-```
+```4d
 $color:="blue:80"
 $color:="#0000FF:80" 
 $color:="rgb(0,0,255):80" 
