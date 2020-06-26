@@ -94,7 +94,7 @@ Il faut savoir que lors de la création d’une instance, le composant affecte d
 
 Exemple : 
 
-```
+```4d
   //setter
 $bc.SectionBGColor(AJUI_bc_standard_default;$color)
 
