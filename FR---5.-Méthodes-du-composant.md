@@ -6,7 +6,7 @@ Il est possible de lui passer en paramètre un objet (template_param) afin d’i
 * **templateName** : Correspond au nom du fichier JSON à importer (template). Si le fichier n’est pas trouvé, la méthode retournera une nouvelle instance d’AJUI_Breadcrumb.
 * **templatePath** (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_BreadCrumb_Templates/).
  
-```
+```4d
 C_OBJECT($template_obj;$bc)
 
 $templateName:="MybreadcrumbTemplate.json"
@@ -29,7 +29,7 @@ Il est possible de lui passer en paramètre un objet (template_param) afin d’i
 * **templateName** : Correspond au nom du fichier JSON à importer (template). Si le fichier n’est pas trouvé, la méthode retournera une nouvelle instance d’AJUI_Breadcrumb.
 * **templatePath** (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_BreadCrumb_Templates/).
  
-```
+```4d
 C_OBJECT($template_obj;$bc)
 
 $templateName:="MybreadcrumbTemplate.json"
