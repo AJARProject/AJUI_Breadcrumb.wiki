@@ -4,7 +4,7 @@ Cette méthode retourne une variable objet (breadcrump) qui représente une inst
 
 Il est possible de lui passer en paramètre un objet (template_param) afin d’importer un template existant (fichier JSON). Propriétés attendues de l'objet (template_param) passé en paramètre :
 * **templateName** : Correspond au nom du fichier JSON à importer (template). Si le fichier n’est pas trouvé, la méthode retournera une nouvelle instance d’AJUI_Breadcrumb.
-* **templatePath** (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_BreadCrumb_Templates/).
+* **templatePath** (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_BreadCrumb_Templates/). Vous pouvez utiliser "#" pour désigner le dossier de ressources de 4D dans votre chemin.
  
 ```4d
 C_OBJECT($template_obj;$bc)
@@ -27,7 +27,7 @@ Cette méthode remplace New AJUI_BreadCrumb à partir de la V18R3, elle permet d
 
 Il est possible de lui passer en paramètre un objet (template_param) afin d’importer un template existant (fichier JSON). Propriétés attendues de l'objet (template_param) passé en paramètre :
 * **templateName** : Correspond au nom du fichier JSON à importer (template). Si le fichier n’est pas trouvé, la méthode retournera une nouvelle instance d’AJUI_Breadcrumb.
-* **templatePath** (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_BreadCrumb_Templates/).
+* **templatePath** (optionnel) : Vous pouvez préciser un chemin pour récupérer le fichier sinon, le composant cherchera dans le dossier par défaut se trouvant dans les ressources de la base hôte (…/Ressources/AJUI_BreadCrumb_Templates/). Vous pouvez utiliser "#" pour désigner le dossier de ressources de 4D dans votre chemin.
  
 ```4d
 C_OBJECT($template_obj;$bc)
